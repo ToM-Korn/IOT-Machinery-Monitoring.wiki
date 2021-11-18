@@ -5,8 +5,11 @@ Bosh seems to build on AWS so they also work with MQTT
 
 ## Literature 
 https://mqtt.org/
+
 https://www.amazon.com/dp/B07JBRCWWZ
+
 https://docs.aws.amazon.com/iot/latest/developerguide/mqtt.html
+
 https://docs.bosch-iot-suite.com/hub/how-to/protocol-adapters/mqttadapter/
 
 
