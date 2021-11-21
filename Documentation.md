@@ -34,7 +34,12 @@ The Emitter (PIN 4) is connected to ground.
 This follows in a Logic 0 everytime the Sensor connects. 
 I do it so because the ESP only has pull up resistors for its IO's > [GPIO API for ESP32](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/api-reference/peripherals/gpio.html)
 
+## ESP System 
+As i just found out I started with the RTOS system which seems to be a realtime multitaskting os configured for esp 
 
+As it seems to take away a lot of coding and configuring ... I stay with it for now. Maybe I switch over to the non OS > IDF version then...
+
+link to descripiton: [differences between RTOS and IDF on ESP32](https://bbs.espressif.com/viewtopic.php?t=838)
 
 ## Reading a Value from a Sensor through a GPIO
 
