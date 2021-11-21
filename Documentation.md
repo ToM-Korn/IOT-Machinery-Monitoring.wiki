@@ -25,12 +25,16 @@ The connection is: Brown +, Blue -, Black OUT
 From the Datasheet I cannot say if the the max electric load should not exceed 200 mA or if the Device uses up to 200 mA. For security I first test it with 100 mA and move up if it is not working.
 
 I hooked the switch to 24 V (industrial standard) with a Resistor of 220 Ohm first. 
-At the output i used a power devider of to resistors with 470 Ohm and 100 Ohm. 
-It worked but when the switch is on the power over the Resistors is to much... 
+At the output i used a voltage divider of to resistors with 22 kOhm Ohm and 4,7 kOhm. 
+This was just for testing. 
 
-I changed the resistors to 47 kOhm and 10 kOhm -> switched the overall power consumption is then 7 mA -> closed it is 5 mA
+At a measured Voltage of 22 Volt comming from the sensor and the 22 kOhm Resistor we have a perfect 10 mA to attach a Optocoupler 4N35.
+At the other side I connect the ESP Dev Board with GPIO 14 (because it fits well to the board) with Pull-up True to the Collector of the Optocoupler (PIN 5). 
+The Emitter (PIN 4) is connected to ground. 
+This follows in a Logic 0 everytime the Sensor connects. 
+I do it so because the ESP only has pull up resistors for its IO's > [GPIO API for ESP32](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/api-reference/peripherals/gpio.html)
 
-The output from the Sensor is 19 Volt. At the outpoint of the Divider the Voltage is appx. 3.8 Volt which is perfectly suitable for a optocoppler to the ESP Dev Board. 
+
 
 ## Reading a Value from a Sensor through a GPIO
 
